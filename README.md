@@ -9,7 +9,14 @@ The first AI-agent-friendly Amazon catalog analysis tool. Query your CLRs with s
 
 > **Hosted API available** at [api.catalogcli.com](https://api.catalogcli.com/docs) — persistent storage, unlimited scans, and API access for $9.99/mo. [Learn more](https://catalogcli.com)
 
-## What's New in v2.3
+## What's New in v2.4
+
+- **Remote MCP** - Connect any cloud MCP client (Town, Claude, and others) to `https://api.catalogcli.com/mcp` over Streamable HTTP with your Catalog API key. No local install. See [Remote MCP](#remote-mcp)
+- **Upload and import from anywhere** - Import a CLR from a public HTTPS URL or upload it directly (up to 50 MiB), then scan by catalog ID
+- **Saved scans** - `catalog_scan_history` and `catalog_get_scan` read saved results without using scan quota
+- **Listing discrepancy monitor** - `catalog listing monitor` compares Seller Central's live US title, brand, description, and bullets against a CLR baseline for every FBA and FBM SKU on an ASIN. See [`catalog listing monitor`](#catalog-listing-monitor)
+
+## v2.3 Seller Central Lookup
 
 - **Seller Central AJAX lookup** - Fetch Amazon's live Seller Central listing JSON with `catalog listing fetch <asin>`
 - **Live listing vs CLR diff** - Compare Amazon's current listing fields against your Category Listing Report with `catalog listing diff <asin> <clr-file>`
